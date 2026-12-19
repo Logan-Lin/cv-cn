@@ -81,6 +81,18 @@
     {\cvhuge\bfseries\color{accent}#1}\par\vspace{2pt}}
 \newcommand{\cvtagline}[1]{{\cvmedium\color{muted}#1}\par\vspace{6pt}}
 
+\RequirePackage{graphicx}
+\newlength{\cvphotowidth}
+\setlength{\cvphotowidth}{2.2cm}
+\newcommand{\cvphotoheader}[2]{%
+    \par\noindent
+    \begin{minipage}[t]{\dimexpr\linewidth-\cvphotowidth-1.5em\relax}
+        \vspace{0pt}#2
+    \end{minipage}\hfill
+    \begin{minipage}[t]{\cvphotowidth}
+        \vspace{0pt}\includegraphics[width=\linewidth]{#1}
+    \end{minipage}\par\vspace{\entryskip}}
+
 \newcommand{\pubentry}[5]{%
     \par\vspace{\entryskip}
     \needspace{4\baselineskip}%
